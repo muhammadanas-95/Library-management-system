@@ -1,0 +1,8 @@
+{
+  "name": "LMS Frontend",
+  "description": "A comprehensive Library Management System frontend built with React, featuring roles for Admins and Students, book tracking, and fine management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
